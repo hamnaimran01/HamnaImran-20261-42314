@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        
+        title {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color:bisque;
+        }
+        h1 {
+            color: #333;
+        }
+        button {
+            padding: 5px 10px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+           
+        }
+        div {
+            margin-bottom: 10px;
+        }
+        .product {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #ccc;
+    background-color: burlywood;
+}
+   
+
+.name {
+    width: 150px;
+    font-weight: bold;
+}
+
+.price {
+    width: 100px;
+    text-align: right;
+    margin-right: 10px;
+}
+.headings {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 2px solid #333;
+    background-color: burlywood;
+    padding: 10px 0;
+    
+}
+
+    </style>
+    <title>Shopping Cart</title>
+</head>
+<body>
+    <h1>Shopping Cart</h1>
+
+    <div class="headings">
+     <h2>Products</h2>
+     <h3>Price (Rs.)</h3>
+     </div>
+
+            <div class="product">
+                <h3>Wireless Mouse</h3>
+                <p class="price">Rs. 1500</p>
+                <button onclick="addToCart('Wireless Mouse', 1500)">Add to Cart</button><br>  
+            </div>
+
+            <div class="product">
+                <h3>Keyboard</h3>
+                <p class="price">Rs. 2500</p>
+                <button onclick="addToCart('Keyboard', 2500)">Add to Cart</button><br>
+            </div>
+
+            <div class="product">
+                <h3>Headphones</h3>
+                <p class="price">Rs. 3000</p>
+                <button onclick="addToCart('Headphones', 3000)">Add to Cart</button><br>
+            </div>
+
+            <script>
+                var cart = [];
+                var Total = 0;
+                function addToCart(productName, price) {
+                    Total = Total + price;
+                }
+            </script>
+
+</body>
+</html>
